@@ -9,9 +9,9 @@ let isFirstStart = false;
 
 export function useAppLocalStorage([state, setState]: [AppState, AppStateSetter]) {
 
-  const {getData: getKanaSelection, setData: setKanaSelection} = useLocalStorage("KANA_SELECTION");
-  const {getData: getCharsetSelection, setData: setCharsetSelection} = useLocalStorage("CHARSET_SELECTION");
-  const {getData: getSettings, setData: setSettings} = useLocalStorage("SETTINGS");
+  const {getData: getKanaSelection, setData: setKanaSelection} = useLocalStorage("KQ_KANA_SELECTION");
+  const {getData: getCharsetSelection, setData: setCharsetSelection} = useLocalStorage("KQ_CHARSET_SELECTION");
+  const {getData: getSettings, setData: setSettings} = useLocalStorage("KQ_SETTINGS");
   const loadedSettings = getSettings();
 
   if (!isFirstStart) isFirstStart = loadedSettings.firstStart === null;

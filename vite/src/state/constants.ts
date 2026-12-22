@@ -14,14 +14,14 @@ const [KanaSelectionMap, HiraganaChars, KatakanaChars] = Kanas
 export {KanaSelectionMap, HiraganaChars, KatakanaChars};
 
 export class LocalStorageKeys {
-  APPLICATION: any;
-  SETTINGS: {
+  KQ_APPLICATION: any;
+  KQ_SETTINGS: {
     firstStart: Date | null;
     defaultStartLevel: number;
     defaultEndLevel: number;
   } = {firstStart: null, defaultStartLevel: 1, defaultEndLevel: 4};
-  KANA_SELECTION: AnyObject<boolean> = KanaSelectionMap;
-  CHARSET_SELECTION: AnyObject<boolean> = {
+  KQ_KANA_SELECTION: AnyObject<boolean> = KanaSelectionMap;
+  KQ_CHARSET_SELECTION: AnyObject<boolean> = {
     charsetHiragana: true,
     charsetKatakana: false,
     charsetRomaji: true,
